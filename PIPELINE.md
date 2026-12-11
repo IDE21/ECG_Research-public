@@ -45,13 +45,13 @@
 ## التشغيل
 
 ```bash
-/opt/anaconda3/envs/ecgresearch/bin/python -I tests/test_phase3.py
+python -I tests/test_phase3.py
 ```
 
 ```bash
-/opt/anaconda3/envs/ecgresearch/bin/python -I scripts/phase3_preprocess.py data audit data/processed
+python -I scripts/phase3_preprocess.py data audit data/processed
 ```
 
 ```bash
-/opt/anaconda3/envs/ecgresearch/bin/python -I scripts/phase3_verify.py audit data/processed
+python -I scripts/phase3_verify.py audit data/processed
 ```
