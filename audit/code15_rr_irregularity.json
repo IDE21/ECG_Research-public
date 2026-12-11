@@ -1,0 +1,27 @@
+{
+  "AF": {
+    "pool": 814,
+    "sampled": 800,
+    "failed": 7,
+    "cv_median": 0.1859,
+    "cv_iqr": [
+      0.142,
+      0.2367
+    ],
+    "irregular_pct": 90.3,
+    "heart_rate_median": 83.6
+  },
+  "normal_ecg": {
+    "pool": 15290,
+    "sampled": 800,
+    "failed": 2,
+    "cv_median": 0.026,
+    "cv_iqr": [
+      0.0147,
+      0.0462
+    ],
+    "irregular_pct": 7.5,
+    "heart_rate_median": 71.2
+  },
+  "irregular_threshold_cv": 0.1
+}

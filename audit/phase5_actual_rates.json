@@ -1,0 +1,493 @@
+{
+ "note": "Sensitivity and specificity in percent on B_s of the held-out source; frozen threshold is also the unlabeled policy's threshold.",
+ "results": {
+  "resnet": {
+   "ptb-xl": {
+    "single": {
+     "frozen": [
+      97.173052,
+      94.806209
+     ],
+     "reference": [
+      97.133421,
+      95.001977
+     ],
+     "labelled_median": [
+      97.164764,
+      94.907047
+     ],
+     "labelled_p5_p95_specificity": [
+      92.81506,
+      96.64079
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 92.575,
+      "code-15": 93.920751,
+      "sph": 98.534241
+     }
+    },
+    "ensemble": {
+     "frozen": [
+      97.357992,
+      94.655922
+     ],
+     "reference": [
+      97.357992,
+      95.001977
+     ],
+     "labelled_median": [
+      97.346036,
+      94.932963
+     ],
+     "labelled_p5_p95_specificity": [
+      92.698914,
+      96.677492
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 92.625,
+      "code-15": 93.925965,
+      "sph": 98.478174
+     }
+    }
+   },
+   "chapman": {
+    "single": {
+     "frozen": [
+      99.966292,
+      86.538558
+     ],
+     "reference": [
+      94.674157,
+      95.008735
+     ],
+     "labelled_median": [
+      94.766393,
+      94.903499
+     ],
+     "labelled_p5_p95_specificity": [
+      92.898188,
+      96.601181
+     ],
+     "threshold_partition_specificity_by_source": {
+      "code-15": 92.685089,
+      "ptb-xl": 94.321233,
+      "sph": 98.005607
+     }
+    },
+    "ensemble": {
+     "frozen": [
+      100.0,
+      86.6858
+     ],
+     "reference": [
+      97.191011,
+      95.008735
+     ],
+     "labelled_median": [
+      97.218112,
+      94.924257
+     ],
+     "labelled_p5_p95_specificity": [
+      92.929965,
+      96.553263
+     ],
+     "threshold_partition_specificity_by_source": {
+      "code-15": 92.778936,
+      "ptb-xl": 94.231726,
+      "sph": 97.997597
+     }
+    }
+   },
+   "sph": {
+    "single": {
+     "frozen": [
+      99.61367,
+      98.286926
+     ],
+     "reference": [
+      99.910847,
+      95.003201
+     ],
+     "labelled_median": [
+      99.909456,
+      94.928916
+     ],
+     "labelled_p5_p95_specificity": [
+      93.031083,
+      96.48552
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 94.3,
+      "code-15": 95.135558,
+      "ptb-xl": 95.604177
+     }
+    },
+    "ensemble": {
+     "frozen": [
+      100.0,
+      98.259722
+     ],
+     "reference": [
+      100.0,
+      95.003201
+     ],
+     "labelled_median": [
+      100.0,
+      94.892193
+     ],
+     "labelled_p5_p95_specificity": [
+      93.011026,
+      96.488269
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 94.625,
+      "code-15": 94.708029,
+      "ptb-xl": 95.723521
+     }
+    }
+   },
+   "code-15": {
+    "single": {
+     "frozen": [
+      96.456996,
+      91.169782
+     ],
+     "reference": [
+      94.428755,
+      95.0
+     ],
+     "labelled_median": [
+      94.470656,
+      94.940507
+     ],
+     "labelled_p5_p95_specificity": [
+      93.159896,
+      96.472186
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 92.825,
+      "ptb-xl": 94.380905,
+      "sph": 97.845414
+     }
+    },
+    "ensemble": {
+     "frozen": [
+      97.304236,
+      90.251817
+     ],
+     "reference": [
+      95.121951,
+      95.0
+     ],
+     "labelled_median": [
+      95.064935,
+      94.939654
+     ],
+     "labelled_p5_p95_specificity": [
+      93.120206,
+      96.413951
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 92.875,
+      "ptb-xl": 94.231726,
+      "sph": 97.917501
+     }
+    }
+   },
+   "cpsc": {
+    "single": {
+     "frozen": [
+      95.586924,
+      92.849402
+     ],
+     "reference": [
+      94.73997,
+      95.01016
+     ],
+     "labelled_median": [
+      94.703182,
+      94.975566
+     ],
+     "labelled_p5_p95_specificity": [
+      92.848293,
+      96.705393
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 93.9,
+      "code-15": 93.242961,
+      "ptb-xl": 94.679264,
+      "sph": 98.221866
+     }
+    },
+    "ensemble": {
+     "frozen": [
+      95.690936,
+      92.978099
+     ],
+     "reference": [
+      94.8737,
+      95.01016
+     ],
+     "labelled_median": [
+      94.860737,
+      94.999407
+     ],
+     "labelled_p5_p95_specificity": [
+      92.840547,
+      96.640212
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 94.125,
+      "code-15": 93.456726,
+      "ptb-xl": 94.231726,
+      "sph": 98.197837
+     }
+    }
+   },
+   "georgia": {
+    "single": {
+     "frozen": [
+      88.689139,
+      92.11899
+     ],
+     "reference": [
+      87.078652,
+      95.003666
+     ],
+     "labelled_median": [
+      87.047733,
+      94.943343
+     ],
+     "labelled_p5_p95_specificity": [
+      93.057174,
+      96.463422
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 93.9,
+      "code-15": 93.242961,
+      "ptb-xl": 94.679264,
+      "sph": 98.221866
+     }
+    },
+    "ensemble": {
+     "frozen": [
+      89.700375,
+      92.353619
+     ],
+     "reference": [
+      88.202247,
+      95.003666
+     ],
+     "labelled_median": [
+      88.28125,
+      94.917682
+     ],
+     "labelled_p5_p95_specificity": [
+      93.066713,
+      96.543867
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 94.125,
+      "code-15": 93.456726,
+      "ptb-xl": 94.231726,
+      "sph": 98.197837
+     }
+    }
+   }
+  },
+  "cnn_bigru": {
+   "ptb-xl": {
+    "single": {
+     "frozen": [
+      97.648613,
+      94.068618
+     ],
+     "reference": [
+      97.437252,
+      95.001977
+     ],
+     "labelled_median": [
+      97.465344,
+      94.936196
+     ],
+     "labelled_p5_p95_specificity": [
+      92.773846,
+      96.69386
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 93.25,
+      "code-15": 92.752868,
+      "sph": 99.022827
+     }
+    },
+    "ensemble": {
+     "frozen": [
+      98.150594,
+      94.636148
+     ],
+     "reference": [
+      98.084544,
+      95.001977
+     ],
+     "labelled_median": [
+      98.098472,
+      94.934884
+     ],
+     "labelled_p5_p95_specificity": [
+      92.763128,
+      96.693287
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 92.75,
+      "code-15": 93.065693,
+      "sph": 99.199039
+     }
+    }
+   },
+   "chapman": {
+    "single": {
+     "frozen": [
+      100.0,
+      87.262291
+     ],
+     "reference": [
+      98.94382,
+      95.008735
+     ],
+     "labelled_median": [
+      98.97611,
+      94.950124
+     ],
+     "labelled_p5_p95_specificity": [
+      92.834868,
+      96.578952
+     ],
+     "threshold_partition_specificity_by_source": {
+      "code-15": 92.977059,
+      "ptb-xl": 93.953257,
+      "sph": 98.077693
+     }
+    },
+    "ensemble": {
+     "frozen": [
+      100.0,
+      87.272274
+     ],
+     "reference": [
+      99.325843,
+      95.008735
+     ],
+     "labelled_median": [
+      99.29287,
+      94.930152
+     ],
+     "labelled_p5_p95_specificity": [
+      92.943198,
+      96.60018
+     ],
+     "threshold_partition_specificity_by_source": {
+      "code-15": 92.857143,
+      "ptb-xl": 94.082546,
+      "sph": 98.077693
+     }
+    }
+   },
+   "sph": {
+    "single": {
+     "frozen": [
+      99.732541,
+      98.723796
+     ],
+     "reference": [
+      100.0,
+      95.003201
+     ],
+     "labelled_median": [
+      100.0,
+      94.93837
+     ],
+     "labelled_p5_p95_specificity": [
+      93.019712,
+      96.501866
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 94.175,
+      "code-15": 94.989572,
+      "ptb-xl": 95.8727
+     }
+    },
+    "ensemble": {
+     "frozen": [
+      99.851412,
+      98.81181
+     ],
+     "reference": [
+      100.0,
+      95.003201
+     ],
+     "labelled_median": [
+      100.0,
+      94.959612
+     ],
+     "labelled_p5_p95_specificity": [
+      93.02197,
+      96.500793
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 94.125,
+      "code-15": 95.072993,
+      "ptb-xl": 95.822974
+     }
+    }
+   },
+   "code-15": {
+    "single": {
+     "frozen": [
+      96.790757,
+      92.343198
+     ],
+     "reference": [
+      94.78819,
+      95.0
+     ],
+     "labelled_median": [
+      94.843746,
+      94.966727
+     ],
+     "labelled_p5_p95_specificity": [
+      93.164807,
+      96.422408
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 92.4,
+      "ptb-xl": 94.172054,
+      "sph": 98.462155
+     }
+    },
+    "ensemble": {
+     "frozen": [
+      96.790757,
+      92.409138
+     ],
+     "reference": [
+      94.993582,
+      95.0
+     ],
+     "labelled_median": [
+      95.052083,
+      94.950239
+     ],
+     "labelled_p5_p95_specificity": [
+      93.210983,
+      96.474449
+     ],
+     "threshold_partition_specificity_by_source": {
+      "chapman": 92.25,
+      "ptb-xl": 94.331179,
+      "sph": 98.518222
+     }
+    }
+   }
+  }
+ }
+}

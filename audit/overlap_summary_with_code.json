@@ -1,0 +1,36 @@
+{
+  "fingerprints": 133287,
+  "per_source": {
+    "chapman_shaoxing": 10247,
+    "code-15": 39740,
+    "code-test": 826,
+    "ningbo": 34904,
+    "ptb-xl": 21799,
+    "sph": 25770,
+    "unknown": 1
+  },
+  "unusable_code": {
+    "code-15": 260,
+    "code-test": 1
+  },
+  "confirmed_pairs_by_source_pair": {
+    "chapman_shaoxing | ningbo": 71,
+    "chapman_shaoxing | chapman_shaoxing": 13,
+    "chapman_shaoxing | code-15": 1,
+    "ningbo | ningbo": 3,
+    "sph | sph": 168,
+    "code-15 | ptb-xl": 20,
+    "ptb-xl | ptb-xl": 1,
+    "code-15 | code-15": 1605,
+    "code-15 | code-test": 28
+  },
+  "code15_within_pairs_same_patient": 69,
+  "code15_within_pairs_total": 1605,
+  "code_test_records_matched_in_code15_parts": 2,
+  "code15_coverage_note": "only 2 of 18 signal files were compared",
+  "thresholds": {
+    "fingerprint": 0.995,
+    "confirm": 0.98
+  },
+  "basis": "lead II, first 5 s, 100 Hz"
+}

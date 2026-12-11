@@ -1,0 +1,23 @@
+{
+  "changed_headers": 631,
+  "failed": [],
+  "failed_count": 0,
+  "groups": {
+    "cpsc_2018_extra": {
+      "compared": 3,
+      "changed_Dx": 0,
+      "AF_added": 0,
+      "AF_removed": 0,
+      "AFL_added": 0,
+      "AFL_removed": 0
+    },
+    "georgia": {
+      "compared": 628,
+      "changed_Dx": 0,
+      "AF_added": 0,
+      "AF_removed": 0,
+      "AFL_added": 0,
+      "AFL_removed": 0
+    }
+  }
+}

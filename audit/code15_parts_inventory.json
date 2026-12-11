@@ -1,0 +1,28 @@
+{
+  "records_with_signal": 40000,
+  "not_in_exams_csv": 0,
+  "patients": 37658,
+  "share_of_release_files": "2/18",
+  "trace_file_matches": 40000,
+  "labels": {
+    "AF": 814,
+    "1dAVb": 685,
+    "RBBB": 1096,
+    "LBBB": 680,
+    "SB": 653,
+    "ST": 866,
+    "normal_ecg": 15290
+  },
+  "af_pct": 2.04,
+  "af_pct_full_release": 2.03,
+  "af_patients": 763,
+  "recording_length_samples_at_400hz": {
+    "10s_band_3900_4096": 15214,
+    "7s_band_2800_3000": 23573,
+    "other": 1213
+  },
+  "records_with_a_flat_lead": 207,
+  "records_with_nonfinite_values": 0,
+  "age_missing": 0,
+  "sex_missing": 0
+}

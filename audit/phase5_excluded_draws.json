@@ -1,0 +1,59 @@
+{
+ "note": "Percentage of the 1000 draws at m = 500 in which R_s was undefined (no accepted AF under unlabeled repair or the reference), per model; seed mean and maximum over seeds, and the ensemble.",
+ "results": {
+  "resnet": {
+   "ptb-xl": {
+    "single_mean_pct": 0.0,
+    "single_max_pct": 0.0,
+    "ensemble_pct": 0.0
+   },
+   "chapman": {
+    "single_mean_pct": 0.0,
+    "single_max_pct": 0.0,
+    "ensemble_pct": 0.0
+   },
+   "sph": {
+    "single_mean_pct": 0.0,
+    "single_max_pct": 0.0,
+    "ensemble_pct": 0.0
+   },
+   "code-15": {
+    "single_mean_pct": 0.0,
+    "single_max_pct": 0.0,
+    "ensemble_pct": 0.0
+   },
+   "cpsc": {
+    "single_mean_pct": 0.0,
+    "single_max_pct": 0.0,
+    "ensemble_pct": 0.0
+   },
+   "georgia": {
+    "single_mean_pct": 0.0,
+    "single_max_pct": 0.0,
+    "ensemble_pct": 0.0
+   }
+  },
+  "cnn_bigru": {
+   "ptb-xl": {
+    "single_mean_pct": 0.0,
+    "single_max_pct": 0.0,
+    "ensemble_pct": 0.0
+   },
+   "chapman": {
+    "single_mean_pct": 0.0,
+    "single_max_pct": 0.0,
+    "ensemble_pct": 0.0
+   },
+   "sph": {
+    "single_mean_pct": 0.0,
+    "single_max_pct": 0.0,
+    "ensemble_pct": 0.0
+   },
+   "code-15": {
+    "single_mean_pct": 0.0,
+    "single_max_pct": 0.0,
+    "ensemble_pct": 0.0
+   }
+  }
+ }
+}

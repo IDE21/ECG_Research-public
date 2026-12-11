@@ -1,0 +1,22 @@
+# Raw and derived data stay local; each source is obtained from its publisher
+data/
+
+# Downloaded articles remain under their publishers' terms
+papers/
+
+# Record-level tables can be linked to patient identifiers in public metadata
+audit/*.csv
+
+# Per-record predictions and trained weights
+predictions/
+models/
+*.keras
+*.h5
+*.pt
+
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+osf_addendum/
+osf_addendum2/

@@ -1,0 +1,78 @@
+{
+  "fingerprints": 153959,
+  "per_source": {
+    "chapman_shaoxing": 10247,
+    "code-15": 39740,
+    "code-test": 826,
+    "cpsc_2018": 6877,
+    "cpsc_2018_extra": 3451,
+    "georgia": 10344,
+    "ningbo": 34904,
+    "ptb-xl": 21799,
+    "sph": 25770,
+    "unknown": 1
+  },
+  "unusable_challenge": {
+    "cpsc_2018_extra": 2
+  },
+  "limits": {
+    "min_leads": 8,
+    "min_corr": 0.95
+  },
+  "by_source_pair": {
+    "chapman_shaoxing | chapman_shaoxing": {
+      "lead_ii_matches": 13,
+      "confirmed_12_lead": 13
+    },
+    "chapman_shaoxing | code-15": {
+      "lead_ii_matches": 1,
+      "confirmed_12_lead": 0
+    },
+    "chapman_shaoxing | ningbo": {
+      "lead_ii_matches": 71,
+      "confirmed_12_lead": 71
+    },
+    "code-15 | code-15": {
+      "lead_ii_matches": 1605,
+      "confirmed_12_lead": 118,
+      "confirmed_same_patient": 67
+    },
+    "code-15 | code-test": {
+      "lead_ii_matches": 28,
+      "confirmed_12_lead": 0
+    },
+    "code-15 | ptb-xl": {
+      "lead_ii_matches": 20,
+      "confirmed_12_lead": 0
+    },
+    "cpsc_2018 | cpsc_2018": {
+      "lead_ii_matches": 261,
+      "confirmed_12_lead": 261
+    },
+    "cpsc_2018 | cpsc_2018_extra": {
+      "lead_ii_matches": 352,
+      "confirmed_12_lead": 352
+    },
+    "cpsc_2018_extra | cpsc_2018_extra": {
+      "lead_ii_matches": 69,
+      "confirmed_12_lead": 69
+    },
+    "georgia | georgia": {
+      "lead_ii_matches": 96,
+      "confirmed_12_lead": 96
+    },
+    "ningbo | ningbo": {
+      "lead_ii_matches": 3,
+      "confirmed_12_lead": 3
+    },
+    "ptb-xl | ptb-xl": {
+      "lead_ii_matches": 1,
+      "confirmed_12_lead": 0
+    },
+    "sph | sph": {
+      "lead_ii_matches": 168,
+      "confirmed_12_lead": 168,
+      "confirmed_same_patient": 168
+    }
+  }
+}

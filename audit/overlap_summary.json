@@ -1,0 +1,23 @@
+{
+  "fingerprints": 92721,
+  "per_source": {
+    "chapman_shaoxing": 10247,
+    "ningbo": 34904,
+    "ptb-xl": 21799,
+    "sph": 25770,
+    "unknown": 1
+  },
+  "unusable": {},
+  "confirmed_pairs_by_source_pair": {
+    "chapman_shaoxing | ningbo": 71,
+    "chapman_shaoxing | chapman_shaoxing": 13,
+    "ningbo | ningbo": 3,
+    "sph | sph": 168,
+    "ptb-xl | ptb-xl": 1
+  },
+  "thresholds": {
+    "fingerprint": 0.995,
+    "confirm": 0.98
+  },
+  "basis": "lead II, first 5 s, 100 Hz"
+}

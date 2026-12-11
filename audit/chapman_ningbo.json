@@ -1,0 +1,34 @@
+{
+  "groups": {
+    "chapman_shaoxing": {
+      "records": 10247,
+      "AF": 1780,
+      "AFL": 445,
+      "AF_or_AFL": 2225,
+      "AF_pct": 17.37,
+      "AFL_pct": 4.34,
+      "AF_or_AFL_pct": 21.71
+    },
+    "ningbo": {
+      "records": 34904,
+      "AF": 0,
+      "AFL": 7615,
+      "AF_or_AFL": 7615,
+      "AF_pct": 0.0,
+      "AFL_pct": 21.82,
+      "AF_or_AFL_pct": 21.82
+    },
+    "not_in_challenge": {
+      "records": 1,
+      "AF": 0,
+      "AFL": 0,
+      "AF_or_AFL": 0,
+      "AF_pct": 0.0,
+      "AFL_pct": 0.0,
+      "AF_or_AFL_pct": 0.0
+    }
+  },
+  "exact_duplicate_signal_pairs": 87,
+  "duplicate_pairs_across_chapman_and_ningbo": 71,
+  "duplicate_examples": "3 example pairs removed from the public copy (record identifiers are not published)"
+}

@@ -1,0 +1,332 @@
+{
+  "all_passed": true,
+  "checks": {
+    "counts_ptb-xl": true,
+    "counts_chapman": true,
+    "counts_sph": true,
+    "counts_code-15": true,
+    "counts_georgia": true,
+    "counts_cpsc": true,
+    "counts_sph_10s": true,
+    "leakage_none": true,
+    "partition_reproducible": true,
+    "no_confirmed_duplicates_across_sources": true,
+    "fractions_chapman": true,
+    "fractions_code-15": true,
+    "fractions_ptb-xl": true,
+    "fractions_sph": true,
+    "signals_chapman": true,
+    "lead_order_chapman": true,
+    "signals_code-15": true,
+    "lead_order_code-15": true,
+    "signals_cpsc": true,
+    "lead_order_cpsc": true,
+    "signals_georgia": true,
+    "lead_order_georgia": true,
+    "signals_ptb-xl": true,
+    "lead_order_ptb-xl": true,
+    "signals_sph": true,
+    "lead_order_sph": true,
+    "no_nonfinite_input": true,
+    "all_records_twelve_leads": true
+  },
+  "leakage_problems": [],
+  "counts_vs_protocol": {
+    "ptb-xl": {
+      "expected": [
+        21798,
+        21742,
+        1514
+      ],
+      "found": [
+        21798,
+        21742,
+        1514
+      ]
+    },
+    "chapman": {
+      "expected": [
+        10232,
+        9794,
+        1780
+      ],
+      "found": [
+        10232,
+        9794,
+        1780
+      ]
+    },
+    "sph": {
+      "expected": [
+        25770,
+        25669,
+        673
+      ],
+      "found": [
+        25770,
+        25669,
+        673
+      ]
+    },
+    "code-15": {
+      "expected": [
+        39329,
+        39299,
+        779
+      ],
+      "found": [
+        39329,
+        39299,
+        779
+      ]
+    },
+    "georgia": {
+      "expected": [
+        10283,
+        10081,
+        534
+      ],
+      "found": [
+        10283,
+        10081,
+        534
+      ]
+    },
+    "cpsc": {
+      "expected": [
+        10301,
+        10204,
+        1346
+      ],
+      "found": [
+        10301,
+        10204,
+        1346
+      ]
+    }
+  },
+  "partition_sha256": "c8873f25f54d480f37a11d53c86321555c1414b925b66a389e9df5cad78474e2",
+  "partition_shares": {
+    "chapman": {
+      "train": {
+        "record_share": 0.6999,
+        "af_pct": 18.19,
+        "records": 7161
+      },
+      "early_stop": {
+        "record_share": 0.0999,
+        "af_pct": 18.06,
+        "records": 1022
+      },
+      "threshold": {
+        "record_share": 0.1,
+        "af_pct": 18.2,
+        "records": 1023
+      },
+      "internal_test": {
+        "record_share": 0.1003,
+        "af_pct": 18.15,
+        "records": 1026
+      }
+    },
+    "code-15": {
+      "train": {
+        "record_share": 0.7002,
+        "af_pct": 1.97,
+        "records": 27537
+      },
+      "early_stop": {
+        "record_share": 0.0997,
+        "af_pct": 1.99,
+        "records": 3922
+      },
+      "threshold": {
+        "record_share": 0.0996,
+        "af_pct": 1.99,
+        "records": 3918
+      },
+      "internal_test": {
+        "record_share": 0.1005,
+        "af_pct": 2.03,
+        "records": 3952
+      }
+    },
+    "ptb-xl": {
+      "train": {
+        "record_share": 0.6983,
+        "af_pct": 6.99,
+        "records": 15221
+      },
+      "early_stop": {
+        "record_share": 0.102,
+        "af_pct": 6.94,
+        "records": 2224
+      },
+      "threshold": {
+        "record_share": 0.0993,
+        "af_pct": 7.07,
+        "records": 2164
+      },
+      "internal_test": {
+        "record_share": 0.1004,
+        "af_pct": 6.73,
+        "records": 2189
+      }
+    },
+    "sph": {
+      "train": {
+        "record_share": 0.7007,
+        "af_pct": 2.63,
+        "records": 18058
+      },
+      "early_stop": {
+        "record_share": 0.0997,
+        "af_pct": 2.57,
+        "records": 2569
+      },
+      "threshold": {
+        "record_share": 0.0998,
+        "af_pct": 2.58,
+        "records": 2573
+      },
+      "internal_test": {
+        "record_share": 0.0997,
+        "af_pct": 2.66,
+        "records": 2570
+      }
+    }
+  },
+  "fold_sizes": {
+    "ptb-xl": {
+      "train": 52353,
+      "early_stop": 7462,
+      "threshold": 7455,
+      "internal_test": 7492,
+      "target_a": 21798,
+      "target_b": 21742,
+      "train_af": 2262
+    },
+    "chapman": {
+      "train": 60676,
+      "early_stop": 8702,
+      "threshold": 8641,
+      "internal_test": 8691,
+      "target_a": 10232,
+      "target_b": 9794,
+      "train_af": 2076
+    },
+    "sph": {
+      "train": 49544,
+      "early_stop": 7117,
+      "threshold": 7056,
+      "internal_test": 7118,
+      "target_a": 25770,
+      "target_b": 25669,
+      "train_af": 2849
+    },
+    "code-15": {
+      "train": 40005,
+      "early_stop": 5765,
+      "threshold": 5705,
+      "internal_test": 5730,
+      "target_a": 39329,
+      "target_b": 39299,
+      "train_af": 2779
+    },
+    "all-primary": {
+      "train": 67526,
+      "early_stop": 9682,
+      "threshold": 9619,
+      "internal_test": 9677,
+      "target_a": 20584,
+      "target_b": 20285,
+      "train_af": 3322
+    }
+  },
+  "signals": {
+    "chapman": {
+      "records": 10232,
+      "file_size_ok": true,
+      "all_finite": true,
+      "records_sd_not_one": 0,
+      "records_with_zero_lead": 0,
+      "index_contiguous": true,
+      "median_sd_mv": 0.2007,
+      "p99_max_abs": 17.3,
+      "median_einthoven_residual": 0.0038,
+      "median_goldberger_residual": 0.0131
+    },
+    "code-15": {
+      "records": 39329,
+      "file_size_ok": true,
+      "all_finite": true,
+      "records_sd_not_one": 0,
+      "records_with_zero_lead": 0,
+      "index_contiguous": true,
+      "median_sd_mv": 0.3344,
+      "p99_max_abs": 25.0,
+      "median_einthoven_residual": 0.0,
+      "median_goldberger_residual": 0.0146
+    },
+    "cpsc": {
+      "records": 10301,
+      "file_size_ok": true,
+      "all_finite": true,
+      "records_sd_not_one": 0,
+      "records_with_zero_lead": 0,
+      "index_contiguous": true,
+      "median_sd_mv": 0.1946,
+      "p99_max_abs": 16.5,
+      "median_einthoven_residual": 0.0032,
+      "median_goldberger_residual": 0.0044
+    },
+    "georgia": {
+      "records": 10283,
+      "file_size_ok": true,
+      "all_finite": true,
+      "records_sd_not_one": 0,
+      "records_with_zero_lead": 0,
+      "index_contiguous": true,
+      "median_sd_mv": 0.16,
+      "p99_max_abs": 16.1,
+      "median_einthoven_residual": 0.0053,
+      "median_goldberger_residual": 0.0032
+    },
+    "ptb-xl": {
+      "records": 21798,
+      "file_size_ok": true,
+      "all_finite": true,
+      "records_sd_not_one": 0,
+      "records_with_zero_lead": 0,
+      "index_contiguous": true,
+      "median_sd_mv": 0.1777,
+      "p99_max_abs": 16.0,
+      "median_einthoven_residual": 0.0028,
+      "median_goldberger_residual": 0.0033
+    },
+    "sph": {
+      "records": 25770,
+      "file_size_ok": true,
+      "all_finite": true,
+      "records_sd_not_one": 0,
+      "records_with_zero_lead": 0,
+      "index_contiguous": true,
+      "median_sd_mv": 0.1709,
+      "p99_max_abs": 15.6,
+      "median_einthoven_residual": 0.0051,
+      "median_goldberger_residual": 0.003
+    }
+  },
+  "clusters": {
+    "chapman": 10219,
+    "code-15": 37085,
+    "cpsc": 9645,
+    "georgia": 10193,
+    "ptb-xl": 18868,
+    "sph": 24666
+  },
+  "external_sources": [
+    "georgia",
+    "cpsc"
+  ]
+}

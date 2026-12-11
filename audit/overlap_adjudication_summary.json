@@ -1,0 +1,42 @@
+{
+  "limits": {
+    "min_leads": 8,
+    "min_corr": 0.95
+  },
+  "pairs_examined": 1654,
+  "by_source_pair": {
+    "chapman_shaoxing | code-15": {
+      "lead_ii_matches": 1,
+      "confirmed_12_lead": 0,
+      "median_of_median_corr": 0.525,
+      "spike_share_median_rejected": 0.048,
+      "spike_share_median_confirmed": null
+    },
+    "code-15 | code-15": {
+      "lead_ii_matches": 1605,
+      "confirmed_12_lead": 118,
+      "median_of_median_corr": 0.51,
+      "spike_share_median_rejected": 0.047,
+      "spike_share_median_confirmed": 0.243
+    },
+    "code-15 | code-test": {
+      "lead_ii_matches": 28,
+      "confirmed_12_lead": 0,
+      "median_of_median_corr": -0.551,
+      "spike_share_median_rejected": 0.038,
+      "spike_share_median_confirmed": null
+    },
+    "code-15 | ptb-xl": {
+      "lead_ii_matches": 20,
+      "confirmed_12_lead": 0,
+      "median_of_median_corr": 0.485,
+      "spike_share_median_rejected": 0.044,
+      "spike_share_median_confirmed": null
+    }
+  },
+  "largest_number_of_partners_for_one_record": 56,
+  "records_with_ten_or_more_partners": 111,
+  "code15_within_confirmed": 118,
+  "code15_within_confirmed_same_patient": 67,
+  "code_test_records_with_confirmed_match": 0
+}

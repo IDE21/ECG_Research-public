@@ -1,0 +1,80 @@
+{
+  "n": 300,
+  "neurokit_median": {
+    "QRS": 178.0,
+    "QT": 428.0,
+    "PR": 93.0
+  },
+  "12sl": {
+    "QRS": {
+      "pairs": 295,
+      "reference_median": 94.0,
+      "median_difference": 82.0,
+      "abs_diff_p90": 152.6,
+      "spearman": 0.115
+    },
+    "QT": {
+      "pairs": 295,
+      "reference_median": 398.0,
+      "median_difference": 38.0,
+      "abs_diff_p90": 111.2,
+      "spearman": 0.509
+    },
+    "PR": {
+      "pairs": 267,
+      "reference_median": 162.0,
+      "median_difference": -67.0,
+      "abs_diff_p90": 112.8,
+      "spearman": 0.217
+    },
+    "HR_spearman_vs_rr_inverse": 0.929
+  },
+  "unig": {
+    "QRS": {
+      "pairs": 295,
+      "reference_median": 96.0,
+      "median_difference": 79.0,
+      "abs_diff_p90": 151.8,
+      "spearman": 0.08
+    },
+    "QT": {
+      "pairs": 295,
+      "reference_median": 402.0,
+      "median_difference": 35.0,
+      "abs_diff_p90": 111.2,
+      "spearman": 0.537
+    },
+    "PR": {
+      "pairs": 299,
+      "reference_median": 160.0,
+      "median_difference": -62.0,
+      "abs_diff_p90": 113.0,
+      "spearman": 0.245
+    },
+    "HR_spearman_vs_rr_inverse": 0.934
+  },
+  "ecgdeli": {
+    "QRS": {
+      "pairs": 295,
+      "reference_median": 160.0,
+      "median_difference": 15.0,
+      "abs_diff_p90": 88.6,
+      "spearman": 0.202
+    },
+    "QT": {
+      "pairs": 295,
+      "reference_median": 514.0,
+      "median_difference": -85.0,
+      "abs_diff_p90": 190.4,
+      "spearman": 0.444
+    },
+    "PR": {
+      "pairs": 299,
+      "reference_median": 271.0,
+      "median_difference": -176.0,
+      "abs_diff_p90": 241.2,
+      "spearman": 0.181
+    },
+    "HR_spearman_vs_rr_inverse": 0.931
+  }
+}

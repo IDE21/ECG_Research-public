@@ -1,0 +1,124 @@
+{
+  "checksums": {
+    "files": 41348,
+    "match_own_list": 41348,
+    "missing_from_own_list": 0,
+    "present_in_2021_list": 41348,
+    "match_2021_list": 40717
+  },
+  "cpsc_2018": {
+    "records": 6877,
+    "sampling_rates": {
+      "500": 6877
+    },
+    "seconds_min_median_max": [
+      6.0,
+      12.0,
+      144.0
+    ],
+    "exactly_10s": 2416,
+    "age_missing": 9,
+    "sex_missing": 0,
+    "no_diagnosis": 0,
+    "AF": 1221,
+    "AFL": 0,
+    "SR": 918,
+    "LBBB": 236,
+    "RBBB": 1857,
+    "IAVB": 722,
+    "AF_pct": 17.75,
+    "rr_AF": {
+      "sampled": 800,
+      "failed": 0,
+      "cv_median": 0.1985,
+      "irregular_pct": 95.8
+    },
+    "rr_SR": {
+      "sampled": 800,
+      "failed": 0,
+      "cv_median": 0.0261,
+      "irregular_pct": 1.8
+    }
+  },
+  "cpsc_2018_extra": {
+    "records": 3453,
+    "sampling_rates": {
+      "500": 3453
+    },
+    "seconds_min_median_max": [
+      8.0,
+      12.0,
+      98.0
+    ],
+    "exactly_10s": 1403,
+    "age_missing": 3,
+    "sex_missing": 0,
+    "no_diagnosis": 0,
+    "AF": 153,
+    "AFL": 54,
+    "SR": 4,
+    "LBBB": 38,
+    "RBBB": 114,
+    "IAVB": 106,
+    "AF_pct": 4.43,
+    "rr_AF": {
+      "sampled": 153,
+      "failed": 0,
+      "cv_median": 0.1988,
+      "irregular_pct": 95.4
+    },
+    "rr_AFL": {
+      "sampled": 54,
+      "failed": 3,
+      "cv_median": 0.156,
+      "irregular_pct": 62.7
+    },
+    "rr_SR": {
+      "sampled": 4,
+      "failed": 0,
+      "cv_median": 0.0496,
+      "irregular_pct": 0.0
+    }
+  },
+  "georgia": {
+    "records": 10344,
+    "sampling_rates": {
+      "500": 10344
+    },
+    "seconds_min_median_max": [
+      5.0,
+      10.0,
+      10.0
+    ],
+    "exactly_10s": 10292,
+    "age_missing": 77,
+    "sex_missing": 0,
+    "no_diagnosis": 0,
+    "AF": 570,
+    "AFL": 186,
+    "SR": 1752,
+    "LBBB": 231,
+    "RBBB": 556,
+    "IAVB": 769,
+    "AF_pct": 5.51,
+    "rr_AF": {
+      "sampled": 570,
+      "failed": 6,
+      "cv_median": 0.1741,
+      "irregular_pct": 79.3
+    },
+    "rr_AFL": {
+      "sampled": 186,
+      "failed": 0,
+      "cv_median": 0.1144,
+      "irregular_pct": 54.3
+    },
+    "rr_SR": {
+      "sampled": 800,
+      "failed": 0,
+      "cv_median": 0.0194,
+      "irregular_pct": 2.6
+    }
+  },
+  "irregular_threshold_cv": 0.1
+}

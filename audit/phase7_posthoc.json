@@ -1,0 +1,821 @@
+{
+ "note": "Post hoc, not registered; descriptive point estimates without intervals. Codes can co-occur, so shares by code do not sum to 100.",
+ "internal_age_gap": {
+  "resnet": {
+   "ptb-xl": {
+    "chapman": {
+     "all": {
+      "G_single_mean": 4.787018255578092,
+      "records": 986,
+      "af": 179
+     },
+     "age_lt_65": {
+      "G_single_mean": -1.5987211554602255e-15,
+      "records": 574,
+      "af": 37
+     },
+     "age_ge_65": {
+      "G_single_mean": 11.456310679611649,
+      "records": 412,
+      "af": 142
+     }
+    },
+    "code-15": {
+     "all": {
+      "G_single_mean": 4.215860146947047,
+      "records": 3947,
+      "af": 80
+     },
+     "age_lt_65": {
+      "G_single_mean": -1.5745647236941722,
+      "records": 2642,
+      "af": 12
+     },
+     "age_ge_65": {
+      "G_single_mean": 15.93869731800766,
+      "records": 1305,
+      "af": 68
+     }
+    },
+    "sph": {
+     "all": {
+      "G_single_mean": -8.245408362641658,
+      "records": 2559,
+      "af": 68
+     },
+     "age_lt_65": {
+      "G_single_mean": -10.467836257309942,
+      "records": 2052,
+      "af": 30
+     },
+     "age_ge_65": {
+      "G_single_mean": 0.749506903353056,
+      "records": 507,
+      "af": 38
+     }
+    }
+   },
+   "chapman": {
+    "code-15": {
+     "all": {
+      "G_single_mean": 2.6906511274385596,
+      "records": 3947,
+      "af": 80
+     },
+     "age_lt_65": {
+      "G_single_mean": -0.9386828160484489,
+      "records": 2642,
+      "af": 12
+     },
+     "age_ge_65": {
+      "G_single_mean": 10.038314176245208,
+      "records": 1305,
+      "af": 68
+     }
+    },
+    "ptb-xl": {
+     "all": {
+      "G_single_mean": 1.7482837528604107,
+      "records": 2185,
+      "af": 147
+     },
+     "age_lt_65": {
+      "G_single_mean": -3.2019308125502826,
+      "records": 1243,
+      "af": 42
+     },
+     "age_ge_65": {
+      "G_single_mean": 7.869565217391303,
+      "records": 920,
+      "af": 100
+     }
+    },
+    "sph": {
+     "all": {
+      "G_single_mean": -8.8315748339195,
+      "records": 2559,
+      "af": 68
+     },
+     "age_lt_65": {
+      "G_single_mean": -10.438596491228072,
+      "records": 2052,
+      "af": 30
+     },
+     "age_ge_65": {
+      "G_single_mean": -2.3274161735700205,
+      "records": 507,
+      "af": 38
+     }
+    }
+   },
+   "sph": {
+    "chapman": {
+     "all": {
+      "G_single_mean": 0.2839756592292074,
+      "records": 986,
+      "af": 179
+     },
+     "age_lt_65": {
+      "G_single_mean": -1.4982578397212554,
+      "records": 574,
+      "af": 37
+     },
+     "age_ge_65": {
+      "G_single_mean": 2.766990291262134,
+      "records": 412,
+      "af": 142
+     }
+    },
+    "code-15": {
+     "all": {
+      "G_single_mean": -1.5961489739042325,
+      "records": 3947,
+      "af": 80
+     },
+     "age_lt_65": {
+      "G_single_mean": -5.374716124148373,
+      "records": 2642,
+      "af": 12
+     },
+     "age_ge_65": {
+      "G_single_mean": 6.053639846743294,
+      "records": 1305,
+      "af": 68
+     }
+    },
+    "ptb-xl": {
+     "all": {
+      "G_single_mean": -1.5469107551487418,
+      "records": 2185,
+      "af": 147
+     },
+     "age_lt_65": {
+      "G_single_mean": -6.613032984714401,
+      "records": 1243,
+      "af": 42
+     },
+     "age_ge_65": {
+      "G_single_mean": 4.608695652173911,
+      "records": 920,
+      "af": 100
+     }
+    }
+   },
+   "code-15": {
+    "chapman": {
+     "all": {
+      "G_single_mean": 4.7464503042596355,
+      "records": 986,
+      "af": 179
+     },
+     "age_lt_65": {
+      "G_single_mean": 3.1010452961672463,
+      "records": 574,
+      "af": 37
+     },
+     "age_ge_65": {
+      "G_single_mean": 7.038834951456309,
+      "records": 412,
+      "af": 142
+     }
+    },
+    "ptb-xl": {
+     "all": {
+      "G_single_mean": 2.4439359267734537,
+      "records": 2185,
+      "af": 147
+     },
+     "age_lt_65": {
+      "G_single_mean": -2.1238938053097356,
+      "records": 1243,
+      "af": 42
+     },
+     "age_ge_65": {
+      "G_single_mean": 8.021739130434781,
+      "records": 920,
+      "af": 100
+     }
+    },
+    "sph": {
+     "all": {
+      "G_single_mean": -5.627198124267293,
+      "records": 2559,
+      "af": 68
+     },
+     "age_lt_65": {
+      "G_single_mean": -6.773879142300196,
+      "records": 2052,
+      "af": 30
+     },
+     "age_ge_65": {
+      "G_single_mean": -0.9861932938856033,
+      "records": 507,
+      "af": 38
+     }
+    }
+   },
+   "all-primary": {
+    "chapman": {
+     "all": {
+      "G_single_mean": 4.07707910750507,
+      "records": 986,
+      "af": 179
+     },
+     "age_lt_65": {
+      "G_single_mean": 2.578397212543553,
+      "records": 574,
+      "af": 37
+     },
+     "age_ge_65": {
+      "G_single_mean": 6.165048543689319,
+      "records": 412,
+      "af": 142
+     }
+    },
+    "code-15": {
+     "all": {
+      "G_single_mean": 1.9913858626805152,
+      "records": 3947,
+      "af": 80
+     },
+     "age_lt_65": {
+      "G_single_mean": -2.3845571536714623,
+      "records": 2642,
+      "af": 12
+     },
+     "age_ge_65": {
+      "G_single_mean": 10.850574712643677,
+      "records": 1305,
+      "af": 68
+     }
+    },
+    "ptb-xl": {
+     "all": {
+      "G_single_mean": 2.2334096109839807,
+      "records": 2185,
+      "af": 147
+     },
+     "age_lt_65": {
+      "G_single_mean": -2.767497988736928,
+      "records": 1243,
+      "af": 42
+     },
+     "age_ge_65": {
+      "G_single_mean": 8.456521739130434,
+      "records": 920,
+      "af": 100
+     }
+    },
+    "sph": {
+     "all": {
+      "G_single_mean": -9.628761234857368,
+      "records": 2559,
+      "af": 68
+     },
+     "age_lt_65": {
+      "G_single_mean": -11.364522417153998,
+      "records": 2052,
+      "af": 30
+     },
+     "age_ge_65": {
+      "G_single_mean": -2.60355029585799,
+      "records": 507,
+      "af": 38
+     }
+    }
+   }
+  },
+  "cnn_bigru": {
+   "ptb-xl": {
+    "chapman": {
+     "all": {
+      "G_single_mean": 2.4746450304259633,
+      "records": 986,
+      "af": 179
+     },
+     "age_lt_65": {
+      "G_single_mean": -0.13937282229965214,
+      "records": 574,
+      "af": 37
+     },
+     "age_ge_65": {
+      "G_single_mean": 6.116504854368931,
+      "records": 412,
+      "af": 142
+     }
+    },
+    "code-15": {
+     "all": {
+      "G_single_mean": 5.862680516848236,
+      "records": 3947,
+      "af": 80
+     },
+     "age_lt_65": {
+      "G_single_mean": -0.832702498107496,
+      "records": 2642,
+      "af": 12
+     },
+     "age_ge_65": {
+      "G_single_mean": 19.4176245210728,
+      "records": 1305,
+      "af": 68
+     }
+    },
+    "sph": {
+     "all": {
+      "G_single_mean": -10.222743259085581,
+      "records": 2559,
+      "af": 68
+     },
+     "age_lt_65": {
+      "G_single_mean": -12.563352826510721,
+      "records": 2052,
+      "af": 30
+     },
+     "age_ge_65": {
+      "G_single_mean": -0.7495069033530584,
+      "records": 507,
+      "af": 38
+     }
+    }
+   },
+   "chapman": {
+    "code-15": {
+     "all": {
+      "G_single_mean": 2.888269571826702,
+      "records": 3947,
+      "af": 80
+     },
+     "age_lt_65": {
+      "G_single_mean": -1.8622255866767614,
+      "records": 2642,
+      "af": 12
+     },
+     "age_ge_65": {
+      "G_single_mean": 12.505747126436779,
+      "records": 1305,
+      "af": 68
+     }
+    },
+    "ptb-xl": {
+     "all": {
+      "G_single_mean": 5.0983981693363845,
+      "records": 2185,
+      "af": 147
+     },
+     "age_lt_65": {
+      "G_single_mean": -1.158487530168948,
+      "records": 1243,
+      "af": 42
+     },
+     "age_ge_65": {
+      "G_single_mean": 13.0,
+      "records": 920,
+      "af": 100
+     }
+    },
+    "sph": {
+     "all": {
+      "G_single_mean": -8.276670574443141,
+      "records": 2559,
+      "af": 68
+     },
+     "age_lt_65": {
+      "G_single_mean": -10.72124756335283,
+      "records": 2052,
+      "af": 30
+     },
+     "age_ge_65": {
+      "G_single_mean": 1.6173570019723862,
+      "records": 507,
+      "af": 38
+     }
+    }
+   },
+   "sph": {
+    "chapman": {
+     "all": {
+      "G_single_mean": -0.7910750507099401,
+      "records": 986,
+      "af": 179
+     },
+     "age_lt_65": {
+      "G_single_mean": -2.648083623693381,
+      "records": 574,
+      "af": 37
+     },
+     "age_ge_65": {
+      "G_single_mean": 1.7961165048543677,
+      "records": 412,
+      "af": 142
+     }
+    },
+    "code-15": {
+     "all": {
+      "G_single_mean": -0.5827210539650374,
+      "records": 3947,
+      "af": 80
+     },
+     "age_lt_65": {
+      "G_single_mean": -5.753217259651779,
+      "records": 2642,
+      "af": 12
+     },
+     "age_ge_65": {
+      "G_single_mean": 9.885057471264366,
+      "records": 1305,
+      "af": 68
+     }
+    },
+    "ptb-xl": {
+     "all": {
+      "G_single_mean": 1.8672768878718524,
+      "records": 2185,
+      "af": 147
+     },
+     "age_lt_65": {
+      "G_single_mean": -4.778761061946903,
+      "records": 1243,
+      "af": 42
+     },
+     "age_ge_65": {
+      "G_single_mean": 10.195652173913043,
+      "records": 920,
+      "af": 100
+     }
+    }
+   },
+   "code-15": {
+    "chapman": {
+     "all": {
+      "G_single_mean": 1.8052738336713976,
+      "records": 986,
+      "af": 179
+     },
+     "age_lt_65": {
+      "G_single_mean": 0.4529616724738661,
+      "records": 574,
+      "af": 37
+     },
+     "age_ge_65": {
+      "G_single_mean": 3.6893203883495134,
+      "records": 412,
+      "af": 142
+     }
+    },
+    "ptb-xl": {
+     "all": {
+      "G_single_mean": 7.011441647597254,
+      "records": 2185,
+      "af": 147
+     },
+     "age_lt_65": {
+      "G_single_mean": 0.6114239742558314,
+      "records": 1243,
+      "af": 42
+     },
+     "age_ge_65": {
+      "G_single_mean": 15.173913043478262,
+      "records": 920,
+      "af": 100
+     }
+    },
+    "sph": {
+     "all": {
+      "G_single_mean": -6.651035560765925,
+      "records": 2559,
+      "af": 68
+     },
+     "age_lt_65": {
+      "G_single_mean": -8.693957115009749,
+      "records": 2052,
+      "af": 30
+     },
+     "age_ge_65": {
+      "G_single_mean": 1.6173570019723855,
+      "records": 507,
+      "af": 38
+     }
+    }
+   }
+  }
+ },
+ "chapman_negatives_by_code": {
+  "resnet": {
+   "negatives": 8014,
+   "headers_missing": 0,
+   "pct_above_t_single_mean": 13.461442475667582,
+   "pct_above_t_ensemble": 13.314200149737959,
+   "by_code": {
+    "SVT": {
+     "negatives": 584,
+     "pct_above_t_single_mean": 98.25342465753425,
+     "pct_above_t_ensemble": 99.48630136986301,
+     "share_of_all_negatives_above_t_single_mean_pct": 53.18872821653691
+    },
+    "ST": {
+     "negatives": 1564,
+     "pct_above_t_single_mean": 16.930946291560105,
+     "pct_above_t_ensemble": 16.36828644501279,
+     "share_of_all_negatives_above_t_single_mean_pct": 24.545791620318873
+    },
+    "STTC": {
+     "negatives": 659,
+     "pct_above_t_single_mean": 26.22154779969651,
+     "pct_above_t_ensemble": 25.493171471927162,
+     "share_of_all_negatives_above_t_single_mean_pct": 16.017797552836488
+    },
+    "TWC": {
+     "negatives": 1148,
+     "pct_above_t_single_mean": 14.18118466898955,
+     "pct_above_t_ensemble": 14.285714285714285,
+     "share_of_all_negatives_above_t_single_mean_pct": 15.090841675936229
+    },
+    "AT": {
+     "negatives": 121,
+     "pct_above_t_single_mean": 81.98347107438018,
+     "pct_above_t_ensemble": 82.64462809917356,
+     "share_of_all_negatives_above_t_single_mean_pct": 9.195402298850578
+    },
+    "55827005": {
+     "negatives": 873,
+     "pct_above_t_single_mean": 10.698739977090492,
+     "pct_above_t_ensemble": 11.11111111111111,
+     "share_of_all_negatives_above_t_single_mean_pct": 8.657767890248422
+    },
+    "SB": {
+     "negatives": 3889,
+     "pct_above_t_single_mean": 2.267935201851375,
+     "pct_above_t_ensemble": 2.159938287477501,
+     "share_of_all_negatives_above_t_single_mean_pct": 8.175750834260288
+    },
+    "RBBB": {
+     "negatives": 255,
+     "pct_above_t_single_mean": 31.92156862745098,
+     "pct_above_t_ensemble": 31.76470588235294,
+     "share_of_all_negatives_above_t_single_mean_pct": 7.5454208379681145
+    },
+    "APB": {
+     "negatives": 258,
+     "pct_above_t_single_mean": 31.317829457364343,
+     "pct_above_t_ensemble": 32.17054263565892,
+     "share_of_all_negatives_above_t_single_mean_pct": 7.489803485354099
+    },
+    "STDD": {
+     "negatives": 191,
+     "pct_above_t_single_mean": 28.691099476439792,
+     "pct_above_t_ensemble": 30.36649214659686,
+     "share_of_all_negatives_above_t_single_mean_pct": 5.079718205413422
+    },
+    "1AVB": {
+     "negatives": 247,
+     "pct_above_t_single_mean": 21.295546558704455,
+     "pct_above_t_ensemble": 19.4331983805668,
+     "share_of_all_negatives_above_t_single_mean_pct": 4.875787912495366
+    },
+    "ARS": {
+     "negatives": 134,
+     "pct_above_t_single_mean": 38.35820895522388,
+     "pct_above_t_ensemble": 37.3134328358209,
+     "share_of_all_negatives_above_t_single_mean_pct": 4.764553207267334
+    },
+    "LFBBB": {
+     "negatives": 111,
+     "pct_above_t_single_mean": 42.882882882882875,
+     "pct_above_t_ensemble": 43.24324324324324,
+     "share_of_all_negatives_above_t_single_mean_pct": 4.412309974045235
+    },
+    "ALS": {
+     "negatives": 243,
+     "pct_above_t_single_mean": 18.106995884773664,
+     "pct_above_t_ensemble": 18.930041152263374,
+     "share_of_all_negatives_above_t_single_mean_pct": 4.078605858361143
+    },
+    "VPB": {
+     "negatives": 128,
+     "pct_above_t_single_mean": 32.1875,
+     "pct_above_t_ensemble": 29.6875,
+     "share_of_all_negatives_above_t_single_mean_pct": 3.81905821282907
+    },
+    "AQW": {
+     "negatives": 147,
+     "pct_above_t_single_mean": 20.13605442176871,
+     "pct_above_t_ensemble": 19.047619047619047,
+     "share_of_all_negatives_above_t_single_mean_pct": 2.7437893956247685
+    },
+    "SR": {
+     "negatives": 1825,
+     "pct_above_t_single_mean": 1.5452054794520549,
+     "pct_above_t_ensemble": 1.1506849315068493,
+     "share_of_all_negatives_above_t_single_mean_pct": 2.614015572858732
+    },
+    "LVQRSAL": {
+     "negatives": 170,
+     "pct_above_t_single_mean": 16.352941176470587,
+     "pct_above_t_ensemble": 15.294117647058824,
+     "share_of_all_negatives_above_t_single_mean_pct": 2.5769373377827214
+    },
+    "STTU": {
+     "negatives": 141,
+     "pct_above_t_single_mean": 18.72340425531915,
+     "pct_above_t_ensemble": 18.439716312056735,
+     "share_of_all_negatives_above_t_single_mean_pct": 2.4471635150166855
+    },
+    "CR": {
+     "negatives": 53,
+     "pct_above_t_single_mean": 39.62264150943396,
+     "pct_above_t_ensemble": 43.39622641509434,
+     "share_of_all_negatives_above_t_single_mean_pct": 1.9466073414905452
+    },
+    "IVB": {
+     "negatives": 62,
+     "pct_above_t_single_mean": 29.354838709677416,
+     "pct_above_t_ensemble": 29.03225806451613,
+     "share_of_all_negatives_above_t_single_mean_pct": 1.6870596959584723
+    },
+    "TWO": {
+     "negatives": 98,
+     "pct_above_t_single_mean": 14.489795918367346,
+     "pct_above_t_ensemble": 15.306122448979592,
+     "share_of_all_negatives_above_t_single_mean_pct": 1.3162773451983685
+    },
+    "PWC": {
+     "negatives": 95,
+     "pct_above_t_single_mean": 14.105263157894735,
+     "pct_above_t_ensemble": 14.736842105263156,
+     "share_of_all_negatives_above_t_single_mean_pct": 1.2421208750463477
+    },
+    "CCR": {
+     "negatives": 117,
+     "pct_above_t_single_mean": 10.598290598290598,
+     "pct_above_t_ensemble": 10.256410256410255,
+     "share_of_all_negatives_above_t_single_mean_pct": 1.149425287356322
+    },
+    "QTIE": {
+     "negatives": 32,
+     "pct_above_t_single_mean": 19.375,
+     "pct_above_t_ensemble": 18.75,
+     "share_of_all_negatives_above_t_single_mean_pct": 0.574712643678161
+    }
+   }
+  },
+  "cnn_bigru": {
+   "negatives": 8014,
+   "headers_missing": 0,
+   "pct_above_t_single_mean": 12.737709009233841,
+   "pct_above_t_ensemble": 12.72772647866234,
+   "by_code": {
+    "SVT": {
+     "negatives": 584,
+     "pct_above_t_single_mean": 98.86986301369865,
+     "pct_above_t_ensemble": 99.65753424657534,
+     "share_of_all_negatives_above_t_single_mean_pct": 56.56347962382446
+    },
+    "ST": {
+     "negatives": 1564,
+     "pct_above_t_single_mean": 10.88235294117647,
+     "pct_above_t_ensemble": 10.997442455242968,
+     "share_of_all_negatives_above_t_single_mean_pct": 16.67319749216301
+    },
+    "STTC": {
+     "negatives": 659,
+     "pct_above_t_single_mean": 24.94688922610015,
+     "pct_above_t_ensemble": 25.03793626707132,
+     "share_of_all_negatives_above_t_single_mean_pct": 16.10501567398119
+    },
+    "TWC": {
+     "negatives": 1148,
+     "pct_above_t_single_mean": 12.961672473867598,
+     "pct_above_t_ensemble": 13.066202090592336,
+     "share_of_all_negatives_above_t_single_mean_pct": 14.576802507836991
+    },
+    "SB": {
+     "negatives": 3889,
+     "pct_above_t_single_mean": 2.802777063512471,
+     "pct_above_t_ensemble": 2.5713551041398817,
+     "share_of_all_negatives_above_t_single_mean_pct": 10.677899686520377
+    },
+    "AT": {
+     "negatives": 121,
+     "pct_above_t_single_mean": 87.93388429752068,
+     "pct_above_t_ensemble": 90.08264462809917,
+     "share_of_all_negatives_above_t_single_mean_pct": 10.42319749216301
+    },
+    "55827005": {
+     "negatives": 873,
+     "pct_above_t_single_mean": 11.93585337915235,
+     "pct_above_t_ensemble": 11.225658648339062,
+     "share_of_all_negatives_above_t_single_mean_pct": 10.207680250783701
+    },
+    "APB": {
+     "negatives": 258,
+     "pct_above_t_single_mean": 35.96899224806202,
+     "pct_above_t_ensemble": 35.27131782945737,
+     "share_of_all_negatives_above_t_single_mean_pct": 9.090909090909092
+    },
+    "RBBB": {
+     "negatives": 255,
+     "pct_above_t_single_mean": 30.117647058823533,
+     "pct_above_t_ensemble": 30.58823529411765,
+     "share_of_all_negatives_above_t_single_mean_pct": 7.523510971786836
+    },
+    "1AVB": {
+     "negatives": 247,
+     "pct_above_t_single_mean": 21.86234817813765,
+     "pct_above_t_ensemble": 21.86234817813765,
+     "share_of_all_negatives_above_t_single_mean_pct": 5.289968652037618
+    },
+    "STDD": {
+     "negatives": 191,
+     "pct_above_t_single_mean": 27.64397905759163,
+     "pct_above_t_ensemble": 26.701570680628272,
+     "share_of_all_negatives_above_t_single_mean_pct": 5.172413793103449
+    },
+    "LFBBB": {
+     "negatives": 111,
+     "pct_above_t_single_mean": 44.14414414414414,
+     "pct_above_t_ensemble": 46.846846846846844,
+     "share_of_all_negatives_above_t_single_mean_pct": 4.8001567398119125
+    },
+    "ARS": {
+     "negatives": 134,
+     "pct_above_t_single_mean": 35.67164179104478,
+     "pct_above_t_ensemble": 35.82089552238806,
+     "share_of_all_negatives_above_t_single_mean_pct": 4.682601880877744
+    },
+    "VPB": {
+     "negatives": 128,
+     "pct_above_t_single_mean": 33.4375,
+     "pct_above_t_ensemble": 32.8125,
+     "share_of_all_negatives_above_t_single_mean_pct": 4.192789968652037
+    },
+    "ALS": {
+     "negatives": 243,
+     "pct_above_t_single_mean": 16.296296296296294,
+     "pct_above_t_ensemble": 16.46090534979424,
+     "share_of_all_negatives_above_t_single_mean_pct": 3.8793103448275854
+    },
+    "SR": {
+     "negatives": 1825,
+     "pct_above_t_single_mean": 1.7972602739726025,
+     "pct_above_t_ensemble": 1.7534246575342465,
+     "share_of_all_negatives_above_t_single_mean_pct": 3.213166144200627
+    },
+    "AQW": {
+     "negatives": 147,
+     "pct_above_t_single_mean": 18.367346938775512,
+     "pct_above_t_ensemble": 17.687074829931973,
+     "share_of_all_negatives_above_t_single_mean_pct": 2.644984326018809
+    },
+    "LVQRSAL": {
+     "negatives": 170,
+     "pct_above_t_single_mean": 13.764705882352942,
+     "pct_above_t_ensemble": 12.352941176470589,
+     "share_of_all_negatives_above_t_single_mean_pct": 2.292319749216301
+    },
+    "STTU": {
+     "negatives": 141,
+     "pct_above_t_single_mean": 16.170212765957448,
+     "pct_above_t_ensemble": 15.602836879432624,
+     "share_of_all_negatives_above_t_single_mean_pct": 2.2335423197492164
+    },
+    "IVB": {
+     "negatives": 62,
+     "pct_above_t_single_mean": 30.64516129032258,
+     "pct_above_t_ensemble": 27.419354838709676,
+     "share_of_all_negatives_above_t_single_mean_pct": 1.8612852664576802
+    },
+    "CR": {
+     "negatives": 53,
+     "pct_above_t_single_mean": 34.71698113207547,
+     "pct_above_t_ensemble": 35.84905660377358,
+     "share_of_all_negatives_above_t_single_mean_pct": 1.8025078369905956
+    },
+    "TWO": {
+     "negatives": 98,
+     "pct_above_t_single_mean": 13.6734693877551,
+     "pct_above_t_ensemble": 14.285714285714285,
+     "share_of_all_negatives_above_t_single_mean_pct": 1.3126959247648902
+    },
+    "CCR": {
+     "negatives": 117,
+     "pct_above_t_single_mean": 9.914529914529915,
+     "pct_above_t_ensemble": 10.256410256410255,
+     "share_of_all_negatives_above_t_single_mean_pct": 1.1363636363636365
+    },
+    "PWC": {
+     "negatives": 95,
+     "pct_above_t_single_mean": 8.210526315789474,
+     "pct_above_t_ensemble": 6.315789473684211,
+     "share_of_all_negatives_above_t_single_mean_pct": 0.7641065830721003
+    },
+    "QTIE": {
+     "negatives": 32,
+     "pct_above_t_single_mean": 16.875,
+     "pct_above_t_ensemble": 21.875,
+     "share_of_all_negatives_above_t_single_mean_pct": 0.5289968652037619
+    }
+   }
+  }
+ }
+}

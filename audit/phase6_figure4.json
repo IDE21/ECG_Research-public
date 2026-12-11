@@ -1,0 +1,32 @@
+{
+ "note": "Post hoc, descriptive. ResNet ensemble, fold with Chapman-Shaoxing held out. Negatives of each training source on the threshold partition; Chapman-Shaoxing negatives on B_s.",
+ "t": -4.486513144431098,
+ "x_range_drawn": [
+  -8.0,
+  4.0
+ ],
+ "n_negatives": {
+  "code-15": 3836,
+  "ptb-xl": 2011,
+  "sph": 2497,
+  "chapman": 8014
+ },
+ "share_above_t_pct": {
+  "code-15": 7.221063607924921,
+  "ptb-xl": 5.768274490303331,
+  "sph": 2.002402883460152,
+  "chapman": 13.314200149737959
+ },
+ "share_below_drawn_range_pct": {
+  "code-15": 79.5881126173097,
+  "ptb-xl": 78.51815017404277,
+  "sph": 91.71005206247497,
+  "chapman": 72.97229847766408
+ },
+ "share_above_drawn_range_pct": {
+  "code-15": 0.0,
+  "ptb-xl": 0.0,
+  "sph": 0.0,
+  "chapman": 0.0
+ }
+}
